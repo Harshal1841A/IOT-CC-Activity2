@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+
+# Generated X.509 certificates & private keys (regenerate via certs/generate_certs.py)
+certs/*.crt
+certs/*.key
